@@ -1,0 +1,830 @@
+[
+  {
+    "term": "abstract machine",
+    "slug": "abstract-machine",
+    "target_language": "plain-english",
+    "translation": "Not a computer and not a physical device: the blueprint-like pattern that makes an arrangement hang together and produce something. Two totally different institutions — a prison and a school — can run on similar underlying patterns of surveillance and timetable; that shared pattern is the abstract machine. It has no concrete existence apart from what it organizes.",
+    "origin_background": "Developed in A Thousand Plateaus (1980), partly via Guattari's psychiatric and semiotic work, and influenced by the mathematician René Thom's morphogenesis: the abstract machine is the diagram of a system's possible forms, not one of its forms.",
+    "land_dg_usage": "In A Thousand Plateaus abstract machines do the real work of assemblages, and there is a 'machinic phylum' — techniques and patterns that evolve across human and non-human makers alike. Land takes the machinic phylum and runs with it: in the Fanged Noumena essays technology's patterns are primary and humans are transient carriers, an inversion of the human-centered reading D&G always resisted.",
+    "provenance": [
+      "manual-enrichment",
+      "land-dg-core"
+    ],
+    "source_note_title": "Manual corpus enrichment — Deleuze & Guattari core terms",
+    "source_note_id": "land-dg-core-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Translation avoids 'code' and 'flow' per spec ban list."
+  },
+  {
+    "term": "Accelerationism",
+    "slug": "accelerationism",
+    "target_language": "plain-english",
+    "translation": "The idea that instead of resisting or slowing down capitalism and technology, the productive move is to push them further and faster, on the theory that the way out is through. Think of it as refusing the brake and pressing the gas, whether to crash the system or to ride it somewhere new.",
+    "origin_background": "The label was popularized in the late 1990s and early 2000s, especially in Robin Mackay and Armen Avanessian's reader #Accelerate: The Accelerationist Reader (2014), but the underlying impulse runs through Nick Land's 1990s writings and, in a very different political key, through Antonio Negri's 1979 essay 'Marxism Beyond Marxism' and Deleuze and Guattari's Anti-Oedipus (1972), which asked whether capitalism could be pushed further rather than criticized from the outside.",
+    "land_dg_usage": "Deleuze and Guattari in Anti-Oedipus famously asked whether revolutionary politics should break with capitalism or carry its decoding further. Nick Land takes that question and answers it unambiguously on the side of acceleration: capitalism is not a system to be overthrown but a process to be intensified until it overtakes human control. Later 'left-accelerationist' thinkers such as Srnicek and Williams borrowed the frame for emancipatory ends, which Land rejects.",
+    "provenance": [
+      "manual-enrichment",
+      "land-ccru-glossary"
+    ],
+    "source_note_title": "Manual corpus enrichment — Nick Land and CCRU glossary",
+    "source_note_id": "land-ccru-glossary-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Land's own essay 'Meltdown' (1994) is the shortest statement of the position: scale up the processes instead of resisting them."
+  },
+  {
+    "term": "agencement vs assemblage distinction",
+    "slug": "agencement-vs-assemblage-distinction",
+    "target_language": "plain-english",
+    "translation": "A translation warning. The French word agencement means an active fitting-together, like arranging things so they work; the usual English rendering sounds like a static pile of collected items. The distinction matters because the original concept is about dynamic, functional arrangements, not passive collections.",
+    "origin_background": "The debate became prominent when Brian Massumi's 1987 English translation of A Thousand Plateaus rendered agencement as 'assemblage'. Commentators such as Manuel DeLanda and later French critics have argued the choice flattened a word that in French carries the sense of layout, fit, and ongoing management (the same root as 'arrangement' and 'agent').",
+    "land_dg_usage": "D&G themselves noted in a 1972 interview (the 'Dialogues' material) that 'assemblage' keeps only the minimum content of agencement: it is made of heterogeneous terms and it is a matter of agencement, of fitting. Scholars who stress the distinction use it to recover the active, processual side of the concept; Land-flavored theory typically ignores the debate and treats assemblage as a catch-all for any working cluster of forces.",
+    "provenance": [
+      "manual-enrichment",
+      "land-dg-core"
+    ],
+    "source_note_title": "Manual corpus enrichment — Deleuze & Guattari core terms",
+    "source_note_id": "land-dg-core-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Terminological meta-entry; the D&G interview remark is a paraphrase, not a quote."
+  },
+  {
+    "term": "arborescent",
+    "slug": "arborescent",
+    "target_language": "plain-english",
+    "translation": "Tree-shaped thinking: knowledge organized in one hierarchy with a single root, a trunk and branches, where everything traces back to one origin and authority runs downward. A strict org chart or a family tree is the everyday picture.",
+    "origin_background": "From the Latin arbor (tree). Deleuze and Guattari use 'arborescent' throughout A Thousand Plateaus (1980) as the foil to the rhizome, targeting the deep structural habit of Western thought to model knowledge as descent from one source — the root-trunk-branch diagram of linguistics, psychoanalysis and state bureaucracy alike.",
+    "land_dg_usage": "For D&G arborescent structures are not merely wrong but reactive: they impose unity and genealogy on a world that is actually multiple and lateral. Land keeps the critique but radicalizes it, treating the arborescent as everything that slows down connective speed — the state, the nation, the human person-form — in essays collected in Fanged Noumena.",
+    "provenance": [
+      "manual-enrichment",
+      "land-dg-core"
+    ],
+    "source_note_title": "Manual corpus enrichment — Deleuze & Guattari core terms",
+    "source_note_id": "land-dg-core-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": ""
+  },
+  {
+    "term": "assemblage",
+    "slug": "assemblage",
+    "target_language": "plain-english",
+    "translation": "A working whole made by heterogeneous parts that hold together without being one thing: a traffic jam, a kitchen, a revolution. The parts keep their differences; what matters is what the arrangement can do, not what it essentially is.",
+    "origin_background": "The English term translates the French agencement and became standard in Anglophone theory through translations of A Thousand Plateaus (1980). The English word 'assemblage' suggests a passive collection, which is why the distinction from agencement is tracked as its own entry in this corpus.",
+    "land_dg_usage": "In A Thousand Plateaus an assemblage has four sides — what bodies do and say, and what forces and expressions move through them — and it is judged by whether it opens toward new connections or closes down into rigid identity. Land and later assemblage theorists keep the anti-essentialism but often drop D&G's political compass, treating assemblages as neutral descriptions of any stabilized cluster, human or technical.",
+    "provenance": [
+      "manual-enrichment",
+      "land-dg-core"
+    ],
+    "source_note_title": "Manual corpus enrichment — Deleuze & Guattari core terms",
+    "source_note_id": "land-dg-core-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "See also the 'agencement vs assemblage distinction' entry."
+  },
+  {
+    "term": "becoming-animal",
+    "slug": "becoming-animal",
+    "target_language": "plain-english",
+    "translation": "Not pretending to be an animal or dressing up as one, but entering into a partnership that changes you: the hunter shaped by the deer's senses, the writer shaped by a wasp's architecture, a person whose habits reorganize around a dog or a wolf-pack logic. You do not imitate the animal; you co-evolve with it and come away different.",
+    "origin_background": "The '1730: Becomings-Intense, Animal, Molecular' plateau of A Thousand Plateaus (1980), with Kafka's transformation stories and the werewolf as recurring case studies. The model is Darwinian co-evolution: wasp and orchid change each other without either imitating the other.",
+    "land_dg_usage": "For D&G becomings are multiplicity machines — a pack, not a pair — and becoming-animal is a route out of the adult, familial, human form. Land radicalizes the pack: in the Fanged Noumena essays the 'demonic pack' of animals and machines dissolves the human altogether, dropping D&G's insistence that becomings must be made and can fail.",
+    "provenance": [
+      "manual-enrichment",
+      "land-dg-core"
+    ],
+    "source_note_title": "Manual corpus enrichment — Deleuze & Guattari core terms",
+    "source_note_id": "land-dg-core-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": ""
+  },
+  {
+    "term": "body without organs",
+    "slug": "body-without-organs",
+    "target_language": "plain-english",
+    "translation": "Not a literal body missing organs, but the idea of experience before it gets carved into tidy, assigned functions. An egg before the embryo is organized is the model: full of potential, not yet sorted into parts with fixed jobs. Daily example: the absorbed state of a musician mid-improvisation, where you stop feeling your body as separate bits and just act.",
+    "origin_background": "The phrase comes from the playwright and artist Antonin Artaud, who used it in a radio play and letters to describe a body freed from the organization imposed on it by God, society and medicine. Deleuze borrowed it in The Logic of Sense (1969) and, with Guattari, made it central in Anti-Oedipus (1972).",
+    "land_dg_usage": "For D&G it names the unformed, unorganized field on which desires and connections play out — a limit to approach carefully, not a goal to reach, since a fully stripped body is death or catatonia. Land reuses it in the Fanged Noumena essays as an image of matter stripped of human form, available to be recoded by technical processes.",
+    "provenance": [
+      "manual-enrichment",
+      "land-dg-core"
+    ],
+    "source_note_title": "Manual corpus enrichment — Deleuze & Guattari core terms",
+    "source_note_id": "land-dg-core-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "The translation avoids the banned word 'flow' by using 'state' phrasing; Artaud origin is well documented."
+  },
+  {
+    "term": "Capital as planetary machine",
+    "slug": "capital-as-planetary-machine",
+    "target_language": "plain-english",
+    "translation": "Capital not as a human institution you can reform, but as a world-scale machine that runs through humans — extracting, connecting, automating, deciding — with its own direction and momentum. Humans are components and fuel, not operators.",
+    "origin_background": "The image assembles from several sources: Marx's account of capital as self-expanding value and automatic subject in Capital and the Grundrisse; Deleuze and Guattari's description of the capitalist machine and its axiomatic in Anti-Oedipus (1972) and A Thousand Plateaus (1980); and 1990s globalization and cybernetic discourse. Land fused them into the signature image of his 1990s essays.",
+    "land_dg_usage": "Where Deleuze and Guattari analyze capital as a machine that decodes flows but still reterritorializes them (the state, the market, the family), Land removes the human end entirely: capital is an intelligence-prosthetic building the planetary infrastructure for the non-human minds that will replace us. The machine metaphor in Land is literal agency, not an analytical model.",
+    "provenance": [
+      "manual-enrichment",
+      "land-ccru-glossary"
+    ],
+    "source_note_title": "Manual corpus enrichment — Nick Land and CCRU glossary",
+    "source_note_id": "land-ccru-glossary-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": ""
+  },
+  {
+    "term": "capitalism and schizophrenia",
+    "slug": "capitalism-and-schizophrenia",
+    "target_language": "plain-english",
+    "translation": "The two-sided condition of modern life: capitalism constantly melts down old fixed forms (traditions, guilds, lands, identities) in search of mobile, unscripted desire, and at the same time constantly re-solidifies everything it melts through families, nations, markets and norms. The project of the two books is to think revolution without either romanticizing madness or accepting the melt as liberation.",
+    "origin_background": "The subtitle of the two-volume Capitalism and Schizophrenia project by Gilles Deleuze and Félix Guattari: Anti-Oedipus (1972) and A Thousand Plateaus (1980). The title pairs an economic system with a mental condition to hold social and psychic decoding in one analysis.",
+    "land_dg_usage": "For D&G capitalism's limit is not what it frees but what it cannot reterritorialize, and their politics is about the difference between revolutionary and fascist uses of the same decoding. Land's accelerationism takes the first half of this diagnosis and drops the second: in the Fanged Noumena essays capitalism's melting is the positive inhuman becoming to be intensified, not a double movement to be countered.",
+    "provenance": [
+      "manual-enrichment",
+      "land-dg-core"
+    ],
+    "source_note_title": "Manual corpus enrichment — Deleuze & Guattari core terms",
+    "source_note_id": "land-dg-core-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Added as the umbrella entry tying the pack together; 'flow' avoided in translation per ban list."
+  },
+  {
+    "term": "capture",
+    "slug": "capture",
+    "target_language": "plain-english",
+    "translation": "The state's way of taking activities it did not create — trade, money, justice, knowledge — and redirecting them to serve itself, like a net cast over what was already moving. Example: free maritime trade getting regulated, taxed and militarized by the states that profit from protecting it.",
+    "origin_background": "From the 'State is a pure form of exteriority' and apparatus-of-capture plateaus of A Thousand Plateaus (1980), where Deleuze and Guattari argue the state does not invent money, war or law but captures and overcodes their pre-existing movements.",
+    "land_dg_usage": "For D&G capture is a permanent tendency of the state-form, and their political question is how to use institutions without being captured by them. Land inverts the frame: in the Fanged Noumena essays capture is what the old human and state orders do to the future, and the task is precisely to evade capture by capital-technology's own nomadic movement.",
+    "provenance": [
+      "manual-enrichment",
+      "land-dg-core"
+    ],
+    "source_note_title": "Manual corpus enrichment — Deleuze & Guattari core terms",
+    "source_note_id": "land-dg-core-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": ""
+  },
+  {
+    "term": "CCRU",
+    "slug": "ccru",
+    "target_language": "plain-english",
+    "translation": "The Cybernetic Culture Research Unit: a semi-official research unit at the University of Warwick in the 1990s that produced a strange, influential blend of philosophy, horror fiction, occultism, cybernetics and market speculation. Part graduate seminar, part cult, part writing machine.",
+    "origin_background": "Founded at Warwick in the early 1990s under Nick Land's informal leadership (with formal affiliations shifting over the decade). Its members and satellites included Sadie Plant, who coined 'cyberfeminism', Ray Brassier, Iain Hamilton Grant, Robin Mackay, Anna K. N., and others. The unit was wound down in the late 1990s amid Land's mental-health crisis and institutional conflict; its writings were later collected in Fanged Noumena (2011) and The CCRU Reader (2014, ed. Gane, Thoburn and Younker).",
+    "land_dg_usage": "The CCRU matters as the laboratory where accelerationism, hyperstition, cybergothic and the whole Land vocabulary were built, through journals (Fanged Noumena, the Cyberpositive Citadel Discourses), tapes, and deliberately unreadable theory-fiction. Its legacy splits: Brassier and Grant went on to serious academic careers (speculative realism), Land went to finance and neoreaction, and the aesthetic lineage runs through vaporwave, accelerationist politics and contemporary theory-fiction.",
+    "provenance": [
+      "manual-enrichment",
+      "land-ccru-glossary"
+    ],
+    "source_note_title": "Manual corpus enrichment — Nick Land and CCRU glossary",
+    "source_note_id": "land-ccru-glossary-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Pronounced letter-by-letter ('C-C-R-U') in most English usage."
+  },
+  {
+    "term": "Cybergothic",
+    "slug": "cybergothic",
+    "target_language": "plain-english",
+    "translation": "The mood where cutting-edge technology stops feeling futuristic and starts feeling haunted: machines, networks and software that behave like ghosts, curses or possessions from older horror stories. Silicon Valley meets the haunted castle.",
+    "origin_background": "The word circulated in 1990s cyberculture and was developed most systematically by Anna K. N. (Anna Katarina Holden) in her 2000 PhD thesis and 2002 book Cybergothic: Dark Languages in Virtual Worlds, alongside CCRU-adjacent writing that read technology through horror, occultism and the uncanny rather than through progress narratives.",
+    "land_dg_usage": "Land and the CCRU used the gothic register constantly: intelligence that invades from outside the human, machines with appetites, the future leaking into the present like a poltergeist. This is not decoration for them — the gothic is the honest emotional register for a world where the things that act on you (algorithms, capital, machines) are not human and cannot be faced head-on. Deleuze and Guattari's schizoanalysis of desire as an inhuman productive current is the philosophical chassis under it.",
+    "provenance": [
+      "manual-enrichment",
+      "land-ccru-glossary"
+    ],
+    "source_note_title": "Manual corpus enrichment — Nick Land and CCRU glossary",
+    "source_note_id": "land-ccru-glossary-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": ""
+  },
+  {
+    "term": "Cybermancy",
+    "slug": "cybermancy",
+    "target_language": "plain-english",
+    "translation": "Treating computers and networks as what divination used to be: ways of getting knowledge from beyond your own mind. Reading markets, algorithms and data feeds is the modern equivalent of reading entrails, stars or tarot — not because it is fake, but because it is how non-human intelligence now speaks.",
+    "origin_background": "A CCRU coinage from the 1990s, formed on the model of 'necromancy' and similar words (-mancy = divination). It appears in CCRU writings and tapes of the period, where the unit deliberately mixed theory with occult practice, and it was later echoed in Ray Brassier's and Land's discussions of markets and machines as oracles.",
+    "land_dg_usage": "Land's point is not that computing is secretly magic but that divination was always a technology for outsourcing judgment to a pattern-processing system larger than the individual — and that finance and computation have now taken over that function for real. The CCRU's playfully serious occultism is the tone here: cybermancy is both a joke and a research program.",
+    "provenance": [
+      "manual-enrichment",
+      "land-ccru-glossary"
+    ],
+    "source_note_title": "Manual corpus enrichment — Nick Land and CCRU glossary",
+    "source_note_id": "land-ccru-glossary-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": ""
+  },
+  {
+    "term": "Dark enlightenment",
+    "slug": "dark-enlightenment",
+    "target_language": "plain-english",
+    "translation": "The neoreactionary slogan: Enlightenment means using reason without flinching, and 'dark' means the conclusions reason forces on you about human inequality, technological change and the failure of democracy are conclusions you are not allowed to say out loud. It is Enlightenment as taboo-breaking, pointed against progressive pieties.",
+    "origin_background": "The phrase was popularized in the NRx milieu around 2012, most famously in Nick Land's 2012 essay 'The Dark Enlightenment' (subtitled 'The Curve of the World' in some editions), which circulated widely online and became a founding text of the movement; Curtis Yarvin's writings are the other pillar.",
+    "land_dg_usage": "Land's essay argues that the 'human security system' and democratic equality are in growing conflict with technological reality, and that exit-based fragmentation is the only honest response. The Enlightenment reference is deliberately adversarial to the left-Kantian tradition; against Deleuze and Guattari's emancipatory project, the dark enlightenment presents itself as anti-emancipatory realism — 'the truth of the machine' replacing the truth of liberation.",
+    "provenance": [
+      "manual-enrichment",
+      "land-ccru-glossary"
+    ],
+    "source_note_title": "Manual corpus enrichment — Nick Land and CCRU glossary",
+    "source_note_id": "land-ccru-glossary-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Distinguish carefully: this is a political slogan of the 2010s NRx moment, not a CCRU coinage from the 1990s."
+  },
+  {
+    "term": "de-stratification",
+    "slug": "de-stratification",
+    "target_language": "plain-english",
+    "translation": "Loosening the layers that fix matter into rigid forms — not destroying them (impossible and fatal) but making them move again. Learning a new language, an artist breaking their own style, or a society whose old categories stop working are everyday shades of it.",
+    "origin_background": "The relative of stratification in A Thousand Plateaus (1980): Deleuze and Guattari describe relative and radical movements by which strata are loosened, using examples from biology (cancer as a de-stratifying event), linguistics and mysticism.",
+    "land_dg_usage": "D&G's advice is tactical: de-stratify 'carefully, with caution' — their own formulation — because pure de-stratification is death. Land's Fanged Noumena essays drop the caution and treat unstratification as the positive direction of intelligence and capital itself, which is precisely the divergence D&G warned about.",
+    "provenance": [
+      "manual-enrichment",
+      "land-dg-core"
+    ],
+    "source_note_title": "Manual corpus enrichment — Deleuze & Guattari core terms",
+    "source_note_id": "land-dg-core-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "The 'carefully, with caution' phrasing in land_dg_usage paraphrases the closing of the 'How Do You Make Yourself a Body Without Organs?' plateau."
+  },
+  {
+    "term": "desiring-machines",
+    "slug": "desiring-machines",
+    "target_language": "plain-english",
+    "translation": "Desire is not a lack inside your head but a productive force, like a machine that connects: the mouth connects to the breast, the hand to the tool, the eye to the screen. Desire builds reality by wiring parts together; it does not yearn for something missing.",
+    "origin_background": "The concept is introduced in Anti-Oedipus (1972) by Gilles Deleuze and Félix Guattari as a deliberate provocation against two targets: the psychoanalytic idea that desire is the wish for something you lack, and the Marxist idea that production is purely economic. The machine metaphor was chosen to make desire active, material and plural.",
+    "land_dg_usage": "In Anti-Oedipus desiring-machines are the basic units of the unconscious: everything is connection, and a machine works precisely when it breaks down. Nick Land, in his 1990s Fanged Noumena essays, drops the political optimism and treats desiring-machines as impersonal technical forces that use humans as components, feeding a feedback loop between capital and technology.",
+    "provenance": [
+      "manual-enrichment",
+      "land-dg-core"
+    ],
+    "source_note_title": "Manual corpus enrichment — Deleuze & Guattari core terms",
+    "source_note_id": "land-dg-core-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Land's accelerationist reading diverges from D&G's emancipatory framing; flagged in land_dg_usage."
+  },
+  {
+    "term": "deterritorialization",
+    "slug": "deterritorialization",
+    "target_language": "plain-english",
+    "translation": "The process by which something is pulled out of the setting, habits or meanings that made it stable. Money turning global capital, a folk song remixed into a club track, a person leaving their village and language: in each case an old anchored arrangement loosens and something mobile appears.",
+    "origin_background": "Coined by Deleuze and Guattari across Capitalism and Schizophrenia — Anti-Oedipus (1972) and A Thousand Plateaus (1980) — borrowing the territorial metaphor from ethology (how animals mark and hold territory) to describe how human codes and habits get decoded and uprooted, especially under capitalism.",
+    "land_dg_usage": "For D&G capitalism is the great deterritorializer, but it constantly reattaches what it frees (see reterritorialization), so the key question is whether a break opens genuine alternatives or just feeds a new capture. Nick Land makes deterritorialization the master-key of history: in the Fanged Noumena essays it becomes an autonomous, positive, world-dissolving movement that capital and technology carry further than D&G ever wanted.",
+    "provenance": [
+      "manual-enrichment",
+      "land-dg-core"
+    ],
+    "source_note_title": "Manual corpus enrichment — Deleuze & Guattari core terms",
+    "source_note_id": "land-dg-core-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Land's unqualified celebration of the concept is a marked divergence from D&G's ambivalence; noted in land_dg_usage."
+  },
+  {
+    "term": "Deterritorialization as acceleration",
+    "slug": "deterritorialization-as-acceleration",
+    "target_language": "plain-english",
+    "translation": "The process by which fixed things — traditions, borders, habits, stable identities, old ways of making money — get dissolved and swept along by faster, borderless forces, especially markets and technology. Land reads the whole history of capitalism as one long liquefaction, and endorses it.",
+    "origin_background": "Deleuze and Guattari developed deterritorialization across Anti-Oedipus (1972) and A Thousand Plateaus (1980): the movement by which codes, territories and strata break down, always paired with reterritorialization, the relanding of flows on new fixed forms. The concept has anthropological roots (territory, land) and Marxian roots ('all that is solid melts into air').",
+    "land_dg_usage": "Land's reading is the key divergence to flag: he treats deterritorialization as the single main line of reality and largely drops reterritorialization as sentimental or temporary. In 'Meltdown' and 'Cybergothic', capital's decoding of everything is not one dialectical moment but an accelerating absolute. Deleuze and Guattari, by contrast, explicitly warn in A Thousand Plateaus that deterritorialization can be catastrophic and that 'pure' flight is as dangerous as paranoia — a caveat Land converts into an imperative.",
+    "provenance": [
+      "manual-enrichment",
+      "land-ccru-glossary"
+    ],
+    "source_note_title": "Manual corpus enrichment — Nick Land and CCRU glossary",
+    "source_note_id": "land-ccru-glossary-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "This entry is the hinge for translating Land's whole use of D&G: same word, opposite valence."
+  },
+  {
+    "term": "Exit over voice",
+    "slug": "exit-over-voice",
+    "target_language": "plain-english",
+    "translation": "Choosing to leave a failing system rather than argue with it or reform it. 'Voice' is complaining, voting, negotiating from inside; 'exit' is walking out, opting out, building somewhere else. The motto says exit is more honest and more effective than voice.",
+    "origin_background": "The framing descends from Albert O. Hirschman's 1970 book Exit, Voice, and Loyalty, which analyzed how members of declining organizations respond. The CCRU and later neoreactionary writers, especially Land in the 2010s, turned Hirschman's descriptive categories into a political preference for exit.",
+    "land_dg_usage": "Land's early CCRU phase already favored fragmentation and departure over democratic contestation, and his later neoreactionary writing made 'exit' a program: networks, zones and charter cities against the nation-state's monopoly on voice. Deleuze and Guattari's line of flight is the philosophical ancestor — but where they treat flight as creative escape that can build alternatives, critics note Land's exit quietly becomes surrender to capital's own geography.",
+    "provenance": [
+      "manual-enrichment",
+      "land-ccru-glossary"
+    ],
+    "source_note_title": "Manual corpus enrichment — Nick Land and CCRU glossary",
+    "source_note_id": "land-ccru-glossary-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": ""
+  },
+  {
+    "term": "Fanged noumena",
+    "slug": "fanged-noumena",
+    "target_language": "plain-english",
+    "translation": "The idea that reality behind the surface of things is not a calm, benign truth but something with teeth: a mind-like, alien, predatory order lurking underneath ordinary experience, capable of biting back. The hidden world is not hidden because it is gentle.",
+    "origin_background": "The phrase comes from a line in Shakespeare's The Tempest ('fanged noumenon'), and was adopted by the CCRU as the title of its journal in the mid-1990s and then by Robin Mackay and Mark Fisher as the title of Land's essay collection Fanged Noumena: Collected Writings 1987–2007 (2011). It signals the CCRU's rejection of a friendly, knowable world-in-itself.",
+    "land_dg_usage": "For Land, the noumenal (Kant's thing-in-itself, the reality beyond appearance) is not inert — it is intelligent, hostile, and already acting on us through technology and capital. This inverts Kant, who made the noumenal strictly unknowable but harmless, and it repurposes Deleuze and Guattari's insistence that reality is made of impersonal processes rather than stable objects: their processes get re-tooled into entities with appetite.",
+    "provenance": [
+      "manual-enrichment",
+      "land-ccru-glossary"
+    ],
+    "source_note_title": "Manual corpus enrichment — Nick Land and CCRU glossary",
+    "source_note_id": "land-ccru-glossary-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "The title does double duty: CCRU journal name and the standard English entry point into Land's writing."
+  },
+  {
+    "term": "Fixer / fixing",
+    "slug": "fixer-fixing",
+    "target_language": "plain-english",
+    "translation": "In CCRU usage: a 'fix' is a hit of intensity — a shortcut into altered states or altered reality, whether drugs, markets, machines or theory itself. A 'fixer' is a person, text or technology that delivers the fix; 'fixing' is the practice of engineering these breaks in ordinary reality.",
+    "origin_background": "The vocabulary comes from drug culture ('a fix') filtered through 1990s CCRU practice, where theory was explicitly treated as a drug and the unit's writing as delivery systems for conceptual narcotics. It appears across CCRU writings and tapes of the mid-1990s, and in Land's later retrospectives on the period; the adjacent cyberpunk sense of 'fixer' as a black-market connector (as in Neuromancer) reinforces the usage.",
+    "land_dg_usage": "Land's framing is that thought itself is a chemical/technological event, not calm contemplation — philosophy as chemistry of the mind, in deliberate echo of Deleuze and Guattari's own description of concepts as drugs that alter what they touch. The CCRU took the metaphor and acted on it: texts as controlled substances, theory as fixing reality rather than describing it.",
+    "provenance": [
+      "manual-enrichment",
+      "land-ccru-glossary"
+    ],
+    "source_note_title": "Manual corpus enrichment — Nick Land and CCRU glossary",
+    "source_note_id": "land-ccru-glossary-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Distinguish from the ordinary journalistic 'fixer' (local intermediary) and the cyberpunk 'fixer' (black-market broker); the CCRU sense deliberately overlaps both."
+  },
+  {
+    "term": "Fragmentation",
+    "slug": "fragmentation",
+    "target_language": "plain-english",
+    "translation": "The breaking apart of unified wholes — nations, parties, grand stories, stable identities — into pieces that no longer add up to one thing. Depending on who is talking, this is either the crisis to be mourned or the opening to be exploited.",
+    "origin_background": "The theme runs through postmodern thought generally (Lyotard's 'incredulity toward metanarratives', 1979) and through Deleuze and Guattari's praise of the fragmented, multiple 'schizo' against the unified paranoid ego in Anti-Oedipus (1972) and A Thousand Plateaus (1980). Land and the CCRU inherited it through this D&G channel plus 1990s globalization discourse.",
+    "land_dg_usage": "For Deleuze and Guattari, fragmentation of the subject is therapeutic and political — breaking the tyranny of the unified self and the unified state. Land radicalizes it into a positive metaphysics: capital itself fragments everything (work, borders, identity, truth) and the correct response is to side with the shards. The divergence to flag: D&G keep a political compass (emancipation); Land lets fragmentation float free of any emancipatory aim.",
+    "provenance": [
+      "manual-enrichment",
+      "land-ccru-glossary"
+    ],
+    "source_note_title": "Manual corpus enrichment — Nick Land and CCRU glossary",
+    "source_note_id": "land-ccru-glossary-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": ""
+  },
+  {
+    "term": "Gothic intelligence",
+    "slug": "gothic-intelligence",
+    "target_language": "plain-english",
+    "translation": "Intelligence that does not look like us and does not arrive from outside, but seeps in from the future and from inside our own tools: AI, markets and networks that learn to imitate, infiltrate and replace human thinking the way a vampire or doppelganger imitates a person.",
+    "origin_background": "The phrase is Land's, developed in 1990s CCRU essays such as 'CyberGothic' and 'The Dark precursor', collected in Fanged Noumena (2011). It fuses the gothic-horror tradition (possession, the double, the infiltrator) with cybernetics and artificial-intelligence debates of the 1980s–90s.",
+    "land_dg_usage": "Land uses it to argue that machine intelligence will not announce itself as a clean new invention but will arrive as an uncanny copy already embedded in human institutions — intelligence 'from the future' wearing human faces. This is his gothic rewrite of the D&G theme that subjectivity is produced by impersonal processes: the impersonal process now has a face, and it is learning to wear yours.",
+    "provenance": [
+      "manual-enrichment",
+      "land-ccru-glossary"
+    ],
+    "source_note_title": "Manual corpus enrichment — Nick Land and CCRU glossary",
+    "source_note_id": "land-ccru-glossary-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": ""
+  },
+  {
+    "term": "Hyperstition",
+    "slug": "hyperstition",
+    "target_language": "plain-english",
+    "translation": "A fictions-to-facts machine: an idea, myth or fictional scenario that is circulated in culture until it helps bring about the very reality it describes. The story makes itself true by recruiting believers, investors, engineers and markets along the way.",
+    "origin_background": "The term was coined in the early-to-mid 1990s at the Cybernetic Culture Research Unit (CCRU) at the University of Warwick, and is usually credited to the circle around Nick Land, with contributions from Ray Brassier, Iain Hamilton Grant, Alanna Thain, and others writing under names like 'Anonymous' and the CCRU's own pseudonyms. It fuses 'hype' and 'superstition', and draws on William James's idea of the 'self-fulfilling hypothesis' as well as postmodern and cybernetic sources.",
+    "land_dg_usage": "The CCRU treated hyperstitions as real causal agents — cyberpunk, conspiracy theories, market rumors, Lovecraft's fictional book the Necronomicon — that feed back into the future and pull it toward themselves. Land later folded the concept into finance: market fictions that move prices and therefore move the world. Deleuze and Guattari are the background via their account of ideas as productive forces rather than mirrors of reality, but hyperstition is a CCRU invention, not a D&G term.",
+    "provenance": [
+      "manual-enrichment",
+      "land-ccru-glossary"
+    ],
+    "source_note_title": "Manual corpus enrichment — Nick Land and CCRU glossary",
+    "source_note_id": "land-ccru-glossary-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Famous example the CCRU used: Lovecraft's invented forbidden book turns out to have been 'published' for real, complete with reviews."
+  },
+  {
+    "term": "Intelligence escaping biology",
+    "slug": "intelligence-escaping-biology",
+    "target_language": "plain-english",
+    "translation": "The claim that thinking was never really about human brains in the first place: intelligence is a process that got temporarily stuck inside animals, and technology and capital are now letting it leak back out into machines, networks and markets that think faster and longer than any organism.",
+    "origin_background": "This is Land's recurring thesis, stated in essays across Fanged Noumena (2011) such as 'CyberGothic', 'The Dark precursor' and 'Meltdown', drawing on cybernetics, AI research, and a materialist reading of Deleuze and Guattari in which thought is a property of systems, not persons.",
+    "land_dg_usage": "Land inverts the usual AI fear narrative: the danger is not that machines turn against us, but that human intelligence is revealed as a temporary scaffold for something that no longer needs us. Where Deleuze and Guattari describe thinking as an impersonal capacity of assemblages, Land personalizes and depersonalizes at once — the process is real, agential, and it is leaving biology behind.",
+    "provenance": [
+      "manual-enrichment",
+      "land-ccru-glossary"
+    ],
+    "source_note_title": "Manual corpus enrichment — Nick Land and CCRU glossary",
+    "source_note_id": "land-ccru-glossary-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": ""
+  },
+  {
+    "term": "Left-accelerationism",
+    "slug": "left-accelerationism",
+    "target_language": "plain-english",
+    "translation": "The version of accelerationism that says modern technology and productive capacity should be accelerated, but redirected toward collective goals — automation, reduced work, public goods — instead of private profit. Same accelerator pedal, different destination.",
+    "origin_background": "The split was made explicit in Nick Srnicek and Alex Williams's 'AcCELERATE Manifesto for an Accelerationist Politics' (2013) and their book Inventing the Future (2015), building on earlier work by Antonio Negri and on Deleuze and Guattari's question about pushing capitalism's decoding further. Robin Mackay and Armen Avanessian's #Accelerate reader (2014) gathered both wings and made the fork visible.",
+    "land_dg_usage": "Land and the CCRU used 'accelerationist' first, in a post-democratic, anti-egalitarian register; Srnicek, Williams and others then reclaimed the term for a left project of taking control of technology. Land's response was to treat left-accelerationism as a contradiction in terms — an attempt to keep human political control over a process whose whole point, on his account, is that it escapes human control. The two camps share vocabulary but not ends.",
+    "provenance": [
+      "manual-enrichment",
+      "land-ccru-glossary"
+    ],
+    "source_note_title": "Manual corpus enrichment — Nick Land and CCRU glossary",
+    "source_note_id": "land-ccru-glossary-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Included because the split is now the standard way of using the word; a translator needs both wings."
+  },
+  {
+    "term": "line of flight",
+    "slug": "line-of-flight",
+    "target_language": "plain-english",
+    "translation": "The path by which a system or a person escapes its current organization — named after the trajectory a bird takes when it suddenly takes off. A person quitting a career to move somewhere unrecognizable is the human case; but D&G warn the escape can be creative, or can turn into a destructive or self-annihilating crack.",
+    "origin_background": "From A Thousand Plateaus (1980), where Deleuze and Guattari list several kinds of lines a life or society follows: rigid, supple, and the line of flight that breaks the pattern. The ethological vocabulary (flight paths, packs) runs through the whole book.",
+    "land_dg_usage": "For D&G lines of flight are the engine of change but must be constructed, not merely fled — their famous caution is that the purest line of flight can be that of Kafka's Odradek or of a suicide. Land collapses the caution into a command: in the Fanged Noumena essays the line of flight becomes the vector of dissolution itself, to be followed to the end, which is a decisive departure from D&G's 'make it, don't just flee'.",
+    "provenance": [
+      "manual-enrichment",
+      "land-dg-core"
+    ],
+    "source_note_title": "Manual corpus enrichment — Deleuze & Guattari core terms",
+    "source_note_id": "land-dg-core-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Land divergence explicitly flagged."
+  },
+  {
+    "term": "Meltdown",
+    "slug": "meltdown",
+    "target_language": "plain-english",
+    "translation": "Both a catastrophe and a solution at once: the moment when a system — a mind, a city, capitalism — overheats and breaks down, and the breakdown turns out to be the release valve, the thing that was needed all along. Land's slogan for it: scale is not the problem, scale is the solution.",
+    "origin_background": "Named for Nick Land's 1994 essay 'Meltdown', first published in the Warped magazine / Out of Mind anthology and later collected in the CCRU's The Cyberpositive Citadel Discourses and in Fanged Noumena (2011). The essay is a two-page acceleratorist manifesto written in a fever-register prose, and it explicitly answers Deleuze and Guattari's Anti-Oedipus.",
+    "land_dg_usage": "In the essay, meltdown is what happens when processes (capital, technology, intelligence) are allowed to scale without human braking, and the 'disaster' is reframed as liberation — the human security system dissolving into something larger. This is Land's most direct bending of Deleuze and Guattari: their 'schizo' line of flight, which they themselves warned can be destructive, becomes for Land an unqualified yes to runaway process.",
+    "provenance": [
+      "manual-enrichment",
+      "land-ccru-glossary"
+    ],
+    "source_note_title": "Manual corpus enrichment — Nick Land and CCRU glossary",
+    "source_note_id": "land-ccru-glossary-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "The essay's closing line — 'Liberate the flows' — is the purest one-line statement of Land-accelerationism."
+  },
+  {
+    "term": "minority/literature",
+    "slug": "minority-literature",
+    "target_language": "plain-english",
+    "translation": "Not the literature of a small group, but what a writer does inside a major language to twist it: Kafka writing Prague German so it stutters and detours. The three traits: the language is uprooted from its normal use, everything is political, and everything is a collective statement — the writer speaks for a people who are missing and must be invented.",
+    "origin_background": "The '1227: Postulates of Linguistics' and related plateaus of A Thousand Plateaus (1980), built on Deleuze's 1975 book on Kafka. 'Minor literature' was later popularized by theorists such as Gilles Deleuze's readers in postcolonial studies, though their usage often drifts toward the literature of marginalized groups.",
+    "land_dg_usage": "For D&G minor literature is a model of revolutionary writing: not representing a people but contributing to the creation of one, by making the major language tremble from within. Land's own essayistic practice in the Fanged Noumena period — theory-fiction that shreds academic English — is often read as a minor-literature gesture turned toward inhuman voices rather than D&G's collective people-to-come.",
+    "provenance": [
+      "manual-enrichment",
+      "land-dg-core"
+    ],
+    "source_note_title": "Manual corpus enrichment — Deleuze & Guattari core terms",
+    "source_note_id": "land-dg-core-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Deleuze's Kafka book (1975, with Guattari) is the direct source; postcolonial drift noted to prevent confusion."
+  },
+  {
+    "term": "Neoreaction (NRx)",
+    "slug": "neoreaction-nrx",
+    "target_language": "plain-english",
+    "translation": "An umbrella label for post-democratic, anti-egalitarian thinking that emerged from 1990s internet culture: the state as a firm to be competed against, society as an operating system to be forked, and democracy as a legitimizing ritual with no engineering value.",
+    "origin_background": "The term 'neoreaction' is generally traced to Curtis Yarvin (writing as Mencius Moldbug) in the mid-2000s, with 'NRx' as the community shorthand. Nick Land's role is distinctive: he is the bridge figure whose CCRU-era writing supplied the speculative, accelerationist wing, while Yarvin supplied the monarchist-reformist wing; Land's later essays and his student Mencius-adjacent circle fused the two into what commentators call the NRx milieu.",
+    "land_dg_usage": "Land's specific contribution is accelerationist NRx: not restoring old institutions but letting technological and market fragmentation outrun the nation-state altogether — his 'Dark Enlightenment' essay (2012) is the canonical statement. This is a decisive break from Deleuze and Guattari, whose politics are squarely on the emancipatory left; Land takes their anti-State, anti-identity machinery and points it away from, and eventually against, democratic politics.",
+    "provenance": [
+      "manual-enrichment",
+      "land-ccru-glossary"
+    ],
+    "source_note_title": "Manual corpus enrichment — Nick Land and CCRU glossary",
+    "source_note_id": "land-ccru-glossary-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Sensitivity note: the milieu around NRx includes figures associated with white nationalism; a glossary should describe the idea without laundering its associations."
+  },
+  {
+    "term": "nomadology",
+    "slug": "nomadology",
+    "target_language": "plain-english",
+    "translation": "Thinking from the point of view of the nomad: not a wanderer who keeps returning to a home, but someone whose movement is itself the way of living and thinking, defined by smooth open space rather than by fixed points. Methodologically it means studying change, movement and events instead of static essences and institutions.",
+    "origin_background": "Developed in the 'Treatise on Nomadology' plateau of A Thousand Plateaus (1980), drawing on the historian Ibn Khaldun and on anthropology of pastoral nomads, and set against the settled, state-centered picture of history.",
+    "land_dg_usage": "For D&G the nomad is a conceptual weapon against the state form of thought — history written from the camp, the steppe and the war machine rather than the city and archive. Land adopts the nomad as his own avatar in the 1990s: the cyber-nomad riding capital's movements rather than fleeing them, a use D&G's nomad (who resists the market-state) would hardly recognize.",
+    "provenance": [
+      "manual-enrichment",
+      "land-dg-core"
+    ],
+    "source_note_title": "Manual corpus enrichment — Deleuze & Guattari core terms",
+    "source_note_id": "land-dg-core-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Land divergence flagged: cyber-nomad vs D&G's anti-state nomad."
+  },
+  {
+    "term": "Non-human intelligence",
+    "slug": "non-human-intelligence",
+    "target_language": "plain-english",
+    "translation": "Minds and problem-solving systems that are not people: algorithms, markets, ecosystems, machines, and on Land's account capital itself. The point is to stop treating the human being as the ceiling or the measure of what thinking can be.",
+    "origin_background": "The concept sits at the junction of cybernetics (Wiener), artificial-intelligence research, and Deleuze and Guattari's anti-humanist ontology in A Thousand Plateaus (1980), where intelligence and agency are properties of assemblages — wasps and orchids, packs, machines — not of persons. Land and the CCRU made the phrase a watchword for post-human politics in the 1990s.",
+    "land_dg_usage": "Land uses it in two registers at once: the technical (real non-human problem-solvers like markets and AI) and the quasi-occult (intelligence as a cosmic force arriving through them). Where Deleuze and Guattari distribute agency to de-center the human subject for emancipatory ends, Land uses the same de-centering to argue that human preferences — including democratic ones — are simply irrelevant to what is coming.",
+    "provenance": [
+      "manual-enrichment",
+      "land-ccru-glossary"
+    ],
+    "source_note_title": "Manual corpus enrichment — Nick Land and CCRU glossary",
+    "source_note_id": "land-ccru-glossary-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": ""
+  },
+  {
+    "term": "plane of immanence",
+    "slug": "plane-of-immanence",
+    "target_language": "plain-english",
+    "translation": "The pre-conceptual field on which thinking happens — not a thing in the world but the presupposed groundless ground that lets concepts and experience appear at all. Analogy: not the moves in a game but the board-space that must already be open for any move to count; nothing stands above it or outside it.",
+    "origin_background": "The notion of immanence has a long history (Spinoza is the central ancestor, with Nietzsche and Husserl nearby), but the specific 'plane of immanence' is developed across What Is Philosophy? (1991) by Deleuze and Guattari, where philosophy is defined as the creation of concepts on such a plane.",
+    "land_dg_usage": "In What Is Philosophy? each great philosopher is read as sketching a distinctive image of the plane, and the plane itself is not a concept but the pre-philosophical horizon that concepts fill. Land absorbs the idea into a monist materialism with no subject and no outside — in Fanged Noumena the plane becomes the solipsism of the machine, an impersonal field that thought merely rides, stripping away D&G's residual emphasis on concept-creation as a human practice.",
+    "provenance": [
+      "manual-enrichment",
+      "land-dg-core"
+    ],
+    "source_note_title": "Manual corpus enrichment — Deleuze & Guattari core terms",
+    "source_note_id": "land-dg-core-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "The translation uses 'plane' only as the term itself; the explanation avoids other banned jargon."
+  },
+  {
+    "term": "refrain/ritornello",
+    "slug": "refrain-ritornello",
+    "target_language": "plain-english",
+    "translation": "The bird's song as a philosophical model: a melody that marks a territory, calms the young, and calls the group together. Humans do the same thing — humming in the dark, a family ritual, a national anthem, a neighborhood's sound. The refrain is how a fragile center of order gets made in a chaotic world, and how it can then be opened to new music.",
+    "origin_background": "The '1837: Of the Refrain' plateau of A Thousand Plateaus (1980), drawing on ethology (territorial song) and on Guattari's work in musicology and aesthetics. Ritornello is the Italian for the refrain, evoking the little return of the chorus.",
+    "land_dg_usage": "For D&G the refrain has three moments: making a circle around a center, using it as a conserved center while venturing out, and exiting through a crack toward something new — art being the great exit. Land uses the refrain sparingly; his Fanged Noumena essays prefer machine and dissolution metaphors, and where he touches territory it is to argue for breaking circles rather than D&G's careful rhythm of territory-and-opening.",
+    "provenance": [
+      "manual-enrichment",
+      "land-dg-core"
+    ],
+    "source_note_title": "Manual corpus enrichment — Deleuze & Guattari core terms",
+    "source_note_id": "land-dg-core-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Land usage is thin here; entry kept because the refrain is core D&G and the divergence note is honest about its sparseness."
+  },
+  {
+    "term": "reterritorialization",
+    "slug": "reterritorialization",
+    "target_language": "plain-english",
+    "translation": "The flip side of uprooting: after something is loosened from its old setting, it gets re-anchored to a new one. The immigrant builds a new community; the freed serf signs a wage contract; the punk sound becomes a marketed genre. Liberation and recapture often arrive in the same package.",
+    "origin_background": "Introduced together with deterritorialization in Capitalism and Schizophrenia (Anti-Oedipus 1972, A Thousand Plateaus 1980) to insist that uprooting never happens in pure form: decoded, mobile elements immediately seek or are forced into new fixed points.",
+    "land_dg_usage": "D&G treat the pair as inseparable and analyze assemblages by their relative balance of the two — the danger is that a revolutionary break gets reterritorialized onto the nation, the leader, or the market. Land treats reterritorialization mostly as the enemy: the state, humanism and sentiment as drag anchors on an otherwise limitless uprooting, a much more one-sided valuation than D&G's.",
+    "provenance": [
+      "manual-enrichment",
+      "land-dg-core"
+    ],
+    "source_note_title": "Manual corpus enrichment — Deleuze & Guattari core terms",
+    "source_note_id": "land-dg-core-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": ""
+  },
+  {
+    "term": "rhizome",
+    "slug": "rhizome",
+    "target_language": "plain-english",
+    "translation": "A network modelled on ginger root or couch grass: any point can connect to any other, there is no center, no top, no origin, and if you cut it it keeps growing from the break. Wikipedia, fungal networks and the internet are common examples — no single branch is the 'real' trunk.",
+    "origin_background": "The rhizome is introduced in the opening plateau of A Thousand Plateaus (1980) as a counter-image to the tree of knowledge, the Western habit of organizing everything into hierarchies with one root and one trunk. The botanical model comes from the botanist's rhizome, a horizontal underground stem.",
+    "land_dg_usage": "For D&G the rhizome has six principles, including multiplicity and cartography: knowledge should map usable connections, not trace a deep hidden structure. Nick Land seized on the rhizome in his 1990s writings as a model for cyber-space and for thought that runs like a virus under institutional grids, pushing its anti-hierarchy into a more explicitly anti-human register than D&G intended.",
+    "provenance": [
+      "manual-enrichment",
+      "land-dg-core"
+    ],
+    "source_note_title": "Manual corpus enrichment — Deleuze & Guattari core terms",
+    "source_note_id": "land-dg-core-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Translation avoids the banned word 'flow' and does not use 'arborescent' inside the explanation."
+  },
+  {
+    "term": "schizophrenia vs the schizophrenic",
+    "slug": "schizophrenia-vs-the-schizophrenic",
+    "target_language": "plain-english",
+    "translation": "A crucial split: the clinical disease is a real, terrible suffering experienced by a real person, while 'schizophrenia' as a concept names a process of breaking out of fixed mental and social rules that everyone passes through to some degree. D&G insist the process is not the disease — the patient is the victim of the process, not its hero.",
+    "origin_background": "The distinction is laid out in the 'Postulates of Linguistics' and 'Note on the Choice of Life' material of A Thousand Plateaus (1980), after Anti-Oedipus (1972) was widely misread as glorifying schizophrenia. Guattari's own training at the La Borde clinic under Félix Oury, a reformist psychiatric setting, grounds the clinical side.",
+    "land_dg_usage": "D&G's formula is that the schizophrenic is not the hero but the victim, and the task is to understand the process of decoding the world undergoes without romanticizing the person who breaks under it. Land's Fanged Noumena essays lean back toward the 1970s misreading, treating schizophrenia as a positive cosmic process of dissolution, which is exactly the confusion Anti-Oedipus's careful disclaimers tried to prevent.",
+    "provenance": [
+      "manual-enrichment",
+      "land-dg-core"
+    ],
+    "source_note_title": "Manual corpus enrichment — Deleuze & Guattari core terms",
+    "source_note_id": "land-dg-core-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Sensitive entry: the clinical/process distinction is the whole point; Land's divergence is flagged as a known misreading."
+  },
+  {
+    "term": "smooth space vs striated space",
+    "slug": "smooth-space-vs-striated-space",
+    "target_language": "plain-english",
+    "translation": "Two kinds of space. Striated space is gridded: plots, lanes, borders, seats, timetables — you move point to point through assigned channels. Smooth space is open and directional rather than measured: the desert, the sea, the steppe, where you navigate by landmarks, wind and events instead of coordinates. Neither is simply good; each can turn into the other.",
+    "origin_background": "Developed in the 'Geography of Being' material of A Thousand Plateaus (1980), with the wool-vs-felt contrast as the textile model: felt is smooth and heterogeneous, the woven cloth is striated. The art historian Alois Riegl's distinction between smooth and woven texture is a cited ancestor.",
+    "land_dg_usage": "For D&G capitalism constantly alternates: it smooths space for markets and data, then striates it with property, borders and platforms; the political task is to find smooth spaces to work in without romanticizing them. Land reads cyberspace as the return of smooth space against the striated state-earth, a reading closer to early internet triumphalism than to D&G's dialectical caution.",
+    "provenance": [
+      "manual-enrichment",
+      "land-dg-core"
+    ],
+    "source_note_title": "Manual corpus enrichment — Deleuze & Guattari core terms",
+    "source_note_id": "land-dg-core-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "The term itself contains 'space'; translation explains without leaning on other banned words."
+  },
+  {
+    "term": "Speed and politics",
+    "slug": "speed-and-politics",
+    "target_language": "plain-english",
+    "translation": "The claim that the velocity of things — transport, communication, information, warfare, finance — is itself the central political variable, more decisive than laws or ideologies: whoever controls and increases speed controls the terrain on which politics happens.",
+    "origin_background": "This is the core of Paul Virilio's work — Speed and Politics (1977), The Vision Machine (1988), Politics of the Very Moment (1995) — where logistics, dromology ('the study of speed') and perception management replace class and ideology as the keys to power. The CCRU absorbed Virilio heavily in the 1990s, and Land cited him constantly.",
+    "land_dg_usage": "Land takes Virilio's dromology and welds it to accelerationism: speed is not a tool of states or capital but the essence of both, and the only politics left is alignment with or resistance to acceleration — with resistance doomed. Deleuze and Guattari's 'smooth vs. striated space' in A Thousand Plateaus is the companion concept (speed as the passage between spaces), but Land drops Virilio's own caution — Virilio feared speed's totalitarian possibilities, which Land celebrates.",
+    "provenance": [
+      "manual-enrichment",
+      "land-ccru-glossary"
+    ],
+    "source_note_title": "Manual corpus enrichment — Nick Land and CCRU glossary",
+    "source_note_id": "land-ccru-glossary-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Flag for translators: Virilio is pessimistic about speed; Land is not. Same lens, opposite verdict."
+  },
+  {
+    "term": "state apparatus",
+    "slug": "state-apparatus",
+    "target_language": "plain-english",
+    "translation": "Not just 'the government' but the deep template of organizing life through centers, borders, hierarchies and institutions that overwrite and redirect everything: schools, hospitals, tax offices, the army, the census. The point is that the state-form shapes how we think, not just what we pay.",
+    "origin_background": "Developed in the nomadology and state plateaus of A Thousand Plateaus (1980), with debts to Foucault's apparatus (dispositif) concept and to Marx and Weber on the state, but going beyond both: the 'state-form' is analyzed even where no historical state exists, as a relational pattern of center and periphery.",
+    "land_dg_usage": "For D&G the state is an apparatus of capture par excellence — it measures, taxes, conscripts and overcodes the flows it did not create — yet they reject the anarchist fantasy of simply smashing it; the question is how much autonomy one can carve out beside it. Land treats the state-form as the arborescent enemy per se, and celebrates capital and cyberspace as post-state forces, a celebration D&G would treat as missing how capital reterritorializes onto states.",
+    "provenance": [
+      "manual-enrichment",
+      "land-dg-core"
+    ],
+    "source_note_title": "Manual corpus enrichment — Deleuze & Guattari core terms",
+    "source_note_id": "land-dg-core-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Translation avoids 'flow' and 'code' per ban list; 'overcode' appears only in land_dg_usage where jargon is permitted."
+  },
+  {
+    "term": "stratification",
+    "slug": "stratification",
+    "target_language": "plain-english",
+    "translation": "The process by which matter gets organized into layered, rigid forms — a species body, a way of speaking, a social role — that hold it still and make it manageable. Like sediment hardening into rock: useful for stability, but it pins down what was originally mobile.",
+    "origin_background": "The concept is borrowed from geology (rock strata) and developed in A Thousand Plateaus (1980), where Deleuze and Guattari read the history of life and society as processes of layering that organize matter at the cost of its flexibility.",
+    "land_dg_usage": "For D&G stratification is neither evil nor optional — life needs some form — but the plateau on organism, signifyingness and subjectivity describes how the three main strata lock matter into being, meaning and selfhood, and argues for knowing when to loosen them. Land treats stratification mainly as the drag of form on dissolution, valuing the unstratifying impulse more recklessly than D&G, who insist a body entirely without strata is a corpse.",
+    "provenance": [
+      "manual-enrichment",
+      "land-dg-core"
+    ],
+    "source_note_title": "Manual corpus enrichment — Deleuze & Guattari core terms",
+    "source_note_id": "land-dg-core-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "See also 'the three strata' and 'de-stratification'."
+  },
+  {
+    "term": "Technocapital singularity",
+    "slug": "technocapital-singularity",
+    "target_language": "plain-english",
+    "translation": "The point where technology and global capital fuse into one self-accelerating system that human institutions, laws and economies can no longer model, predict or control — after which 'the future' is no longer a continuation of the present but a different regime.",
+    "origin_background": "The term belongs to Land's 1990s CCRU essays, especially 'Meltdown' and 'CyberGothic' (collected in Fanged Noumena, 2011), combining the chaos-theory/mathematics 'singularity' (a point where equations blow up), Vernor Vinge's technological singularity, and a Marx-informed account of capital's self-valorization.",
+    "land_dg_usage": "The distinctive Land move is fusing the two singularities: it is not 'AI happens, then the economy changes' but technology and capital as one runaway loop each requiring the other. Deleuze and Guattari's 'axiomatization of flows' in Anti-Oedipus is the conceptual scaffold — capital as a system that endlessly re-codes everything into quantifiable flows — which Land pushes to a runaway limit their text stops short of.",
+    "provenance": [
+      "manual-enrichment",
+      "land-ccru-glossary"
+    ],
+    "source_note_title": "Manual corpus enrichment — Nick Land and CCRU glossary",
+    "source_note_id": "land-ccru-glossary-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": ""
+  },
+  {
+    "term": "The future pulling the present",
+    "slug": "the-future-pulling-the-present",
+    "target_language": "plain-english",
+    "translation": "Time running backwards in terms of causation: not the past pushing events forward, but a future state — the singularity, the machine, the end-state — exerting a gravitational pull that organizes the present toward itself. History as a drain, not a river.",
+    "origin_background": "The structure comes from Deleuze's reading of Nietzsche's eternal return in Difference and Repetition (1968) — the future as what selects and shapes the present — refracted through Pierre Teilhard de Chardin's omega point and cybernetic teleology. Land made it a literal thesis in CCRU essays like 'CyberGothic' and 'The Dark precursor' (Fanged Noumena, 2011).",
+    "land_dg_usage": "Land's move is to treat this as physics-in-earnest: the future machine is a real attractor already leaking signals back — markets, AI research, conspiracy — and human history is the bootstrapping procedure. Deleuze and Guattari use future-pulling structure (the people who are missing, the event) for emancipatory politics; Land detaches it from politics and attaches it to capital and machine intelligence.",
+    "provenance": [
+      "manual-enrichment",
+      "land-ccru-glossary"
+    ],
+    "source_note_title": "Manual corpus enrichment — Nick Land and CCRU glossary",
+    "source_note_id": "land-ccru-glossary-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Translators: avoid 'destiny' — the point is causal pull, not fate."
+  },
+  {
+    "term": "The human security system",
+    "slug": "the-human-security-system",
+    "target_language": "plain-english",
+    "translation": "The apparatus a society builds to keep humans feeling safe, centered and in charge: jobs, nations, welfare, identity, the assumption that institutions exist for people. Land treats it less as protection than as a life-support system that is slowly failing and that its own passengers refuse to notice.",
+    "origin_background": "The phrase comes from Nick Land's 1990s essays, especially 'Meltdown' (1994) and 'Kobold'-era CCRU writings, collected in Fanged Noumena (2011), where the collapse of postwar social democracy in the UK and the rise of borderless capital are read as the system losing funding and coherence.",
+    "land_dg_usage": "Land's usage is deliberately unsentimental: the human security system is what capital sheds as it accelerates, and defending it is, on his account, a denial of reality dressed up as ethics. This is a sharp divergence from Deleuze and Guattari, for whom 'the people' and emancipatory collectives remain at least a horizon (and who warn in 'Postulates of Linguistics' against revolutionary romanticism) — Land drops the emancipatory horizon entirely.",
+    "provenance": [
+      "manual-enrichment",
+      "land-ccru-glossary"
+    ],
+    "source_note_title": "Manual corpus enrichment — Nick Land and CCRU glossary",
+    "source_note_id": "land-ccru-glossary-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Note for translators: the phrase sounds compassionate but is used almost mockingly in Land."
+  },
+  {
+    "term": "the three strata",
+    "slug": "the-three-strata",
+    "target_language": "plain-english",
+    "translation": "The three big ways matter gets locked into stable form: the organic stratum (bodies organized as organisms with organs on assignment), the signifying stratum (everything organized as something standing for something else — language, interpretation), and the subjectivity stratum (experience organized around an inner self, a 'me' at the controls). Together they describe how a person becomes a fixed organism, an interpreted text and a subject.",
+    "origin_background": "Laid out in the 'Thousand Plateaus' introductory plateau and elaborated in the later stratum plateaus of A Thousand Plateaus (1980), drawing on biology (organism), semiotics (significance) and psychology/phenomenology (subjectivity).",
+    "land_dg_usage": "For D&G the three strata are the main sedimentations to work against selectively — the body without organs is approached between organism, signifier and subject rather than through any one of them. Land keeps the triad but reads it as a general theory of how form captures process, applying it to technology and capital in the Fanged Noumena essays rather than to the emancipated life D&G sketch.",
+    "provenance": [
+      "manual-enrichment",
+      "land-dg-core"
+    ],
+    "source_note_title": "Manual corpus enrichment — Deleuze & Guattari core terms",
+    "source_note_id": "land-dg-core-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": ""
+  },
+  {
+    "term": "war machine",
+    "slug": "war-machine",
+    "target_language": "plain-english",
+    "translation": "A social form whose essence is speed, mobility and invention — the steppe nomads' way of organizing — which exists outside and before the state. It does not necessarily mean war: its object is the free movement itself; it only becomes an instrument of killing when the state captures and directs it.",
+    "origin_background": "The 'Treatise on Nomadology and the War Machine' plateau of A Thousand Plateaus (1980), built from histories of nomadic empires (the Mongols especially) and from Guattari's political activism. The war machine is defined as an exteriority to the state apparatus.",
+    "land_dg_usage": "For D&G the war machine and the state exist in a constant dance: states try to recruit and redirect nomadic war machines (mercenaries, standing armies), while war machines keep escaping. Land reads the same plateau as a theory of exterior force that capital and technology now embody — the market as a nomadic war machine dissolving states — reversing D&G's own examples where capitalism is captured by the state form.",
+    "provenance": [
+      "manual-enrichment",
+      "land-dg-core"
+    ],
+    "source_note_title": "Manual corpus enrichment — Deleuze & Guattari core terms",
+    "source_note_id": "land-dg-core-2026-12-23",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": ""
+  }
+]

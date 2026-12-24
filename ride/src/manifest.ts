@@ -1,0 +1,34 @@
+import type { PluginManifest } from '@fairground/runtime';
+
+export const manifest: PluginManifest = {
+  id: 'dg-land-lexicon',
+  version: '1.0.0',
+  apiVersion: '1',
+  title: 'D&G / Land Lexicon',
+  shortDescription: 'A readable field guide to Deleuze, Guattari, and Nick Land — terms, tensions, and conceptual lineages.',
+  category: 'focus',
+  icon: '⌁',
+  accent: '#e06b3c',
+  maturity: 'pilot',
+  entry: 'native',
+  capabilities: {
+    persistence: 'cloud',
+    authentication: 'optional',
+    sharing: 'none',
+    leaderboard: 'none',
+    network: 'none',
+    notifications: false,
+    export: false,
+  },
+  progress: {
+    schemaVersion: 1,
+    unit: 'items',
+    completionModel: 'percentage',
+    streakEnabledByDefault: false,
+    supportsResume: true,
+    supportsReset: true,
+  },
+  stateSchemaVersion: 1,
+  privacy: { sensitivity: 'low', cloudSyncDefault: 'on' },
+  routes: ['/term/:slug'],
+};
