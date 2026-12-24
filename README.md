@@ -2,11 +2,13 @@
 
 A standalone glossary and translation surface for Deleuze, Guattari, and Nick Land terminology.
 
+## Fairground deployment
+
+The canonical deployed version is [D&G / Land Lexicon in Fairground](https://fg.prismism.com/x/dg-land-lexicon). This repository is also the external ride source loaded by Fairground, so its package contract and `ride/` implementation should be kept in sync with that path.
+
 ## Modes
 
 ### Standalone app
-
-The original Vite app remains available for local exploration:
 
 ```sh
 npm install
