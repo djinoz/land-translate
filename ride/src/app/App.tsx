@@ -72,6 +72,8 @@ export function mountLexicon(ctx: FairgroundPluginContext, snapshot: PluginSnaps
               {ctx.user.kind === 'signed-in' ? <form onSubmit={async (event) => {
                 event.preventDefault();
                 if (!suggestion.trim() || !ctx.functions) return;
+                const nickname = await ctx.account.requestNickname('Suggestions are shown under your nickname, never your email.');
+                if (!nickname) return;
                 setSuggestionState('sending'); setSuggestionError('');
                 try {
                   await ctx.functions.call('submitSuggestion', { termSlug: selected.slug, term: selected.term, suggestion: suggestion.trim() });
