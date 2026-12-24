@@ -27,6 +27,9 @@ export function mountLexicon(ctx: FairgroundPluginContext, snapshot: PluginSnaps
     const [current, setCurrent] = useState(state.selectedSlug);
     const [open, setOpen] = useState(false);
     const [showMap, setShowMap] = useState(false);
+    const [suggestion, setSuggestion] = useState('');
+    const [suggestionState, setSuggestionState] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
+    const [suggestionError, setSuggestionError] = useState('');
     const results = useMemo(() => searchEntries(query).filter((entry) => filter === 'all' || (filter === 'D&G' ? entry.school === 'D&G' : isLandAdjacent(entry.school))), [query, filter]);
     const selected = bySlug.get(current) ?? entries[0]!;
     const choose = (entry: LexiconEntry) => {
@@ -63,6 +66,26 @@ export function mountLexicon(ctx: FairgroundPluginContext, snapshot: PluginSnaps
             <div className="dgl-panels"><section><h3>Lineage</h3><p>{selected.lineage}</p></section><section><h3>How it works here</h3><p>{selected.usage}</p></section></div>
             <section className="dgl-caution"><h3>Keep the distinction alive</h3><p>{selected.caution}</p></section>
             <section className="dgl-relations"><h3>Nearby concepts</h3><div>{selected.relations.map((relation) => <button key={relation} onClick={() => bySlug.has(relation) && choose(bySlug.get(relation)!)}>{relation}</button>)}</div></section>
+            <section className="dgl-suggestion" aria-label="Suggest an improvement">
+              <h3>Suggest an improvement</h3>
+              <p>Found a sharper translation, lineage, or distinction? Send it to the review queue.</p>
+              {ctx.user.kind === 'signed-in' ? <form onSubmit={async (event) => {
+                event.preventDefault();
+                if (!suggestion.trim() || !ctx.functions) return;
+                setSuggestionState('sending'); setSuggestionError('');
+                try {
+                  await ctx.functions.call('submitSuggestion', { termSlug: selected.slug, term: selected.term, suggestion: suggestion.trim() });
+                  setSuggestion(''); setSuggestionState('sent');
+                } catch (error) {
+                  setSuggestionState('error'); setSuggestionError(error instanceof Error ? error.message : 'Suggestion could not be sent');
+                }
+              }}>
+                <textarea value={suggestion} maxLength={2000} onChange={(event) => { setSuggestion(event.target.value); setSuggestionState('idle'); }} placeholder="What should be clearer, better sourced, or more precise?" aria-label="Suggestion" />
+                <button type="submit" disabled={!suggestion.trim() || suggestionState === 'sending'}>{suggestionState === 'sending' ? 'Sending…' : 'Send suggestion'}</button>
+                {suggestionState === 'sent' ? <small>Thanks — it is in the review queue.</small> : null}
+                {suggestionState === 'error' ? <small role="alert">{suggestionError}</small> : null}
+              </form> : <small>Sign in through Fairground to send a suggestion.</small>}
+            </section>
             <footer className="dgl-sources"><strong>Read alongside</strong><a className="dgl-canonical" href={selected.canonicalUrl} target="_blank" rel="noreferrer">Canonical reference ↗</a>{selected.sources.map((source) => source.startsWith('http') ? <a key={source} href={source} target="_blank" rel="noreferrer">Open source</a> : <span key={source}>{source}</span>)}</footer>
           </article>
         </div>

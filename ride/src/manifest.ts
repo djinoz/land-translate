@@ -16,7 +16,7 @@ export const manifest: PluginManifest = {
     authentication: 'optional',
     sharing: 'none',
     leaderboard: 'none',
-    network: 'none',
+    network: 'trusted-write',
     notifications: false,
     export: false,
   },
