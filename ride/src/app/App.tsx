@@ -82,7 +82,7 @@ export function mountLexicon(ctx: FairgroundPluginContext, snapshot: PluginSnaps
             <section className="dgl-suggestion" aria-label="Suggest an improvement">
               <h3>Suggest an improvement</h3>
               <p>Found a sharper translation, lineage, or distinction? Send it to the review queue.</p>
-              {ctx.user.kind === 'signed-in' ? <form onSubmit={async (event) => {
+              {ctx.user.kind === 'signed-in' ? <form style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '12px', alignItems: 'center' }} onSubmit={async (event) => {
                 event.preventDefault();
                 if (!suggestion.trim() || !ctx.functions) return;
                 const nickname = await ctx.account.requestNickname('Suggestions are shown under your nickname, never your email.');
@@ -95,8 +95,8 @@ export function mountLexicon(ctx: FairgroundPluginContext, snapshot: PluginSnaps
                   setSuggestionState('error'); setSuggestionError(error instanceof Error ? error.message : 'Suggestion could not be sent');
                 }
               }}>
-                <textarea value={suggestion} maxLength={2000} onChange={(event) => { setSuggestion(event.target.value); setSuggestionState('idle'); }} placeholder="What should be clearer, better sourced, or more precise?" aria-label="Suggestion" />
-                <button type="submit" disabled={!suggestion.trim() || suggestionState === 'sending'}>{suggestionState === 'sending' ? 'Sending…' : 'Send suggestion'}</button>
+                <textarea style={{ minHeight: '4.5rem', height: '4.5rem', resize: 'vertical', width: '100%', padding: '10px' }} value={suggestion} maxLength={2000} onChange={(event) => { setSuggestion(event.target.value); setSuggestionState('idle'); }} placeholder="What should be clearer, better sourced, or more precise?" aria-label="Suggestion" />
+                <button style={{ justifySelf: 'start', alignSelf: 'center', padding: '12px 18px' }} type="submit" disabled={!suggestion.trim() || suggestionState === 'sending'}>{suggestionState === 'sending' ? 'Sending…' : 'Send suggestion'}</button>
                 {suggestionState === 'sent' ? <small>Thanks — it is in the review queue.</small> : null}
                 {suggestionState === 'error' ? <small role="alert">{suggestionError}</small> : null}
               </form> : <small>Sign in through Fairground to send a suggestion.</small>}
