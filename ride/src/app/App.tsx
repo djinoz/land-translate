@@ -30,12 +30,25 @@ export function mountLexicon(ctx: FairgroundPluginContext, snapshot: PluginSnaps
     const [suggestion, setSuggestion] = useState('');
     const [suggestionState, setSuggestionState] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
     const [suggestionError, setSuggestionError] = useState('');
+    const [isOwner, setIsOwner] = useState(false);
+    const [adminSuggestions, setAdminSuggestions] = useState<Array<{ id: string; term: string; suggestion: string; submitterNickname: string; status: string; createdAt: string }>>([]);
+    const [adminError, setAdminError] = useState('');
     const results = useMemo(() => searchEntries(query).filter((entry) => filter === 'all' || (filter === 'D&G' ? entry.school === 'D&G' : isLandAdjacent(entry.school))), [query, filter]);
     const selected = bySlug.get(current) ?? entries[0]!;
     const choose = (entry: LexiconEntry) => {
       state = { selectedSlug: entry.slug, explored: state.explored.includes(entry.slug) ? state.explored : [...state.explored, entry.slug] };
       setCurrent(entry.slug); setQuery(entry.term); setOpen(false); ctx.navigation.setSubRoute(`/term/${entry.slug}`); save();
     };
+    useEffect(() => {
+      let live = true;
+      void ctx.account.isOwner().then((owner: boolean) => {
+        if (!live || !owner || !ctx.functions) return;
+        setIsOwner(true);
+        return ctx.functions.call<Array<{ id: string; term: string; suggestion: string; submitterNickname: string; status: string; createdAt: string }>>('listSuggestions', {}).then(setAdminSuggestions).catch((error: unknown) => setAdminError(error instanceof Error ? error.message : 'Could not load suggestions'));
+      });
+      return () => { live = false; };
+    }, [ctx]);
+
     useEffect(() => {
       const match = /^\/term\/([a-z0-9-]+)$/.exec(ctx.navigation.subRoute);
       if (match && bySlug.has(match[1]!)) choose(bySlug.get(match[1]!)!);
@@ -88,6 +101,14 @@ export function mountLexicon(ctx: FairgroundPluginContext, snapshot: PluginSnaps
                 {suggestionState === 'error' ? <small role="alert">{suggestionError}</small> : null}
               </form> : <small>Sign in through Fairground to send a suggestion.</small>}
             </section>
+            {isOwner ? <section className="dgl-admin" aria-label="D&G suggestion review">
+              <h3>Admin review</h3>
+              {adminError ? <p role="alert">{adminError}</p> : null}
+              {adminSuggestions.length === 0 ? <p>No suggestions are waiting for review.</p> : adminSuggestions.map((item) => <article key={item.id}>
+                <strong>{item.term} · {item.submitterNickname}</strong><small>{item.status}</small><p>{item.suggestion}</p>
+                {item.status === 'await-review' ? <div><button onClick={async () => { await ctx.functions?.call('reviewSuggestion', { id: item.id, status: 'approved' }); setAdminSuggestions((items) => items.map((x) => x.id === item.id ? { ...x, status: 'approved' } : x)); }}>Approve</button><button onClick={async () => { await ctx.functions?.call('reviewSuggestion', { id: item.id, status: 'rejected' }); setAdminSuggestions((items) => items.map((x) => x.id === item.id ? { ...x, status: 'rejected' } : x)); }}>Reject</button></div> : null}
+              </article>)}
+            </section> : null}
             <footer className="dgl-sources"><strong>Read alongside</strong><a className="dgl-canonical" href={selected.canonicalUrl} target="_blank" rel="noreferrer">Canonical reference ↗</a>{selected.sources.map((source) => source.startsWith('http') ? <a key={source} href={source} target="_blank" rel="noreferrer">Open source</a> : <span key={source}>{source}</span>)}</footer>
           </article>
         </div>
