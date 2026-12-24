@@ -1,8 +1,14 @@
 {
-  "name": "land-translate",
+  "name": "@fairground/plugin-dg-land-lexicon",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
+  "main": "ride/src/index.tsx",
+  "types": "ride/src/public.d.ts",
+  "exports": {
+    ".": "./ride/src/index.tsx",
+    "./manifest": "./ride/src/manifest.ts"
+  },
   "scripts": {
     "dev": "vite",
     "backend:dev": "node functions/server.js",
@@ -26,6 +32,7 @@
     "react-dom": "^19.2.7"
   },
   "devDependencies": {
+    "@fairground/runtime": "link:../../packages/fairground-runtime",
     "@types/node": "^24.13.2",
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",

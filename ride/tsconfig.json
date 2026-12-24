@@ -1,5 +1,15 @@
 {
-  "extends": "../../tsconfig.base.json",
-  "compilerOptions": { "resolveJsonModule": true },
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true
+  },
   "include": ["src"]
 }
