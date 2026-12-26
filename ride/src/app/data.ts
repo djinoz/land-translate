@@ -61,6 +61,8 @@ const canonicalOverrides: Record<string, string> = {
   'deleuzian-reversal-of-platonism': 'https://www.cambridge.org/core/books/abs/cambridge-companion-to-deleuze/deleuzian-reversal-of-platonism/FEB88F2958C654A9D874E653DB7B55AB',
   'object-oriented-ontology': 'https://plato.stanford.edu/entries/speculative-realism/',
   'post-structuralism': 'https://plato.stanford.edu/entries/deleuze/',
+  processual: 'https://plato.stanford.edu/entries/process-philosophy/',
+  'speculative-realism': 'https://plato.stanford.edu/entries/speculative-realism/',
 };
 const firstUrl = (sources: string[]): string | undefined => sources.map(source => source.match(/https?:\/\/\S+/)?.[0]).find(Boolean)?.replace(/[),.;]+$/, '');
 const fallbackReference = (entry: { term: string; slug: string }): string => `https://en.wikipedia.org/w/index.php?search=${encodeURIComponent(entry.term)}`;
