@@ -1,6 +1,6 @@
 import corpus from '../data/corpus.json';
 
-export type School = 'D&G' | 'Land' | 'Land / D&G' | 'Land / neoreaction' | 'Land / CCRU' | 'Land / AI accelerationism' | 'Yarvin / Moldbug' | 'Yarvin / Moldbug / Land' | 'Moldbug / Land' | 'Accelerationism';
+export type School = 'D&G' | 'Land' | 'D&G / Land' | 'Land / D&G' | 'Land / neoreaction' | 'Land / CCRU' | 'Land / AI accelerationism' | 'Yarvin / Moldbug' | 'Yarvin / Moldbug / Land' | 'Moldbug / Land' | 'Accelerationism';
 export interface LexiconEntry {
   term: string; slug: string; school: School; translation: string; lineage: string; usage: string;
   relations: string[]; caution: string; sources: string[]; canonicalUrl: string;
@@ -59,6 +59,8 @@ const canonicalOverrides: Record<string, string> = {
   'difference-and-repetition': 'https://cup.columbia.edu/book/difference-and-repetition/9780231081597/',
   'image-of-thought': 'https://plato.stanford.edu/entries/deleuze/',
   'deleuzian-reversal-of-platonism': 'https://www.cambridge.org/core/books/abs/cambridge-companion-to-deleuze/deleuzian-reversal-of-platonism/FEB88F2958C654A9D874E653DB7B55AB',
+  'object-oriented-ontology': 'https://plato.stanford.edu/entries/speculative-realism/',
+  'post-structuralism': 'https://plato.stanford.edu/entries/deleuze/',
 };
 const firstUrl = (sources: string[]): string | undefined => sources.map(source => source.match(/https?:\/\/\S+/)?.[0]).find(Boolean)?.replace(/[),.;]+$/, '');
 const fallbackReference = (entry: { term: string; slug: string }): string => `https://en.wikipedia.org/w/index.php?search=${encodeURIComponent(entry.term)}`;
