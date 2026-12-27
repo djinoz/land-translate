@@ -18,6 +18,7 @@ function progress(state: State): ProgressSummary {
 export function mountLexicon(ctx: FairgroundPluginContext, snapshot: PluginSnapshot | undefined, container: HTMLElement, css: string) {
   const initial = stateFrom(snapshot);
   let state = initial;
+  let replaceMountedState: ((next: State) => void) | undefined;
   const save = () => { ctx.progress.report(progress(state)); ctx.storage.requestSave(); };
   const root = document.createElement('div'); root.className = 'fg-dgl';
   const style = document.createElement('style'); style.textContent = css; container.append(style, root);
@@ -33,6 +34,12 @@ export function mountLexicon(ctx: FairgroundPluginContext, snapshot: PluginSnaps
     const [isOwner, setIsOwner] = useState(false);
     const [adminSuggestions, setAdminSuggestions] = useState<Array<{ id: string; term: string; suggestion: string; submitterNickname: string; status: string; createdAt: string }>>([]);
     const [adminError, setAdminError] = useState('');
+    replaceMountedState = (next) => {
+      state = next;
+      setCurrent(next.selectedSlug);
+      setQuery(bySlug.get(next.selectedSlug)?.term ?? '');
+      setOpen(false);
+    };
     const results = useMemo(() => searchEntries(query).filter((entry) => filter === 'all' || (filter === 'D&G' ? entry.school === 'D&G' : isLandAdjacent(entry.school))), [query, filter]);
     const selected = bySlug.get(current) ?? entries[0]!;
     const choose = (entry: LexiconEntry) => {
@@ -119,5 +126,11 @@ export function mountLexicon(ctx: FairgroundPluginContext, snapshot: PluginSnaps
   const reactRoot = createRoot(root);
   reactRoot.render(<App />);
   ctx.progress.report(progress(state));
-  return { root, style, getState: () => state, unmount: () => { reactRoot.unmount(); style.remove(); root.remove(); } };
+  return {
+    root,
+    style,
+    getState: () => state,
+    restore: (next: PluginSnapshot) => replaceMountedState?.(stateFrom(next)),
+    unmount: () => { replaceMountedState = undefined; reactRoot.unmount(); style.remove(); root.remove(); },
+  };
 }

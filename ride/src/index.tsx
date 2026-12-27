@@ -27,7 +27,7 @@ export const plugin: FairgroundPlugin = {
       },
       restore(snapshot) {
         state = snapshot;
-        // Restores normally happen before mount; a mounted ride will be refreshed on next open.
+        mounted?.restore(snapshot);
       },
     };
   },
