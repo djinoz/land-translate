@@ -826,5 +826,23 @@
     "status": "seed-current",
     "origin_confidence": "grounded",
     "notes": ""
+  },
+  {
+    "term": "Post-continental philosophy",
+    "slug": "post-continental-philosophy",
+    "target_language": "plain-english",
+    "translation": "A loose, contested label for philosophical work that comes after, moves beyond, or critically reworks the major continental traditions. It can include post-structuralism and newer speculative or materialist approaches, but it is not a settled school with one doctrine or membership list.",
+    "origin_background": "The label is retrospective and unstable rather than a canonical period name. It is often used for work that inherits continental concerns — history, embodiment, power, meaning and difference — while crossing with analytic philosophy, science and technology studies, speculative realism, media theory or contemporary materialism.",
+    "land_dg_usage": "For this lexicon, treat it as a map label rather than a hard category: Deleuze and Guattari are major sources for post-continental trajectories, while Nick Land and the CCRU represent one unusually technological and accelerationist branch. The label should not imply that Land, D&G, speculative realism or post-structuralism form a single consensus.",
+    "provenance": [
+      "manual-enrichment",
+      "land-dg-context"
+    ],
+    "source_note_title": "Manual corpus enrichment — post-continental context",
+    "source_note_id": "land-dg-context-2026-12-25",
+    "source_link": "",
+    "status": "seed-candidate",
+    "origin_confidence": "provisional",
+    "notes": "Deliberately marked provisional: the label is useful for orientation but contested and should not be presented as a canonical school."
   }
 ]
