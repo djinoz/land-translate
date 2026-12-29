@@ -30,5 +30,15 @@ export const manifest: PluginManifest = {
   },
   stateSchemaVersion: 1,
   privacy: { sensitivity: 'low', cloudSyncDefault: 'on' },
+  backend: {
+    storage: 'trusted-collections',
+    callables: [
+      { name: 'submitSuggestion', auth: 'email' },
+      { name: 'listSuggestions', auth: 'optional' },
+      { name: 'reviewSuggestion', auth: 'moderator' },
+    ],
+    collections: [{ name: 'dgLandSuggestions', access: 'trusted-function-only' }],
+    secrets: [],
+  },
   routes: ['/term/:slug'],
 };
