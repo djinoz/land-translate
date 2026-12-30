@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import type { FairgroundPluginContext, PluginSnapshot, ProgressSummary } from '@fairground/runtime';
 import { bySlug, entries, isLandAdjacent, searchEntries, stats, type LexiconEntry } from './data';
+import numogramUrl from '../assets/numogram.svg';
 
 type State = { selectedSlug: string; explored: string[] };
 const DEFAULT = entries[0]!.slug;
@@ -62,6 +63,7 @@ export function mountLexicon(ctx: FairgroundPluginContext, snapshot: PluginSnaps
     }, []);
     return <main className="dgl-shell">
       <div className="dgl-watermarks" aria-hidden="true">
+        <div className="dgl-numogram-tiles" style={{ backgroundImage: `url(${numogramUrl})` }} />
         <svg className="dgl-watermark dgl-numogram" viewBox="0 0 520 520" role="presentation">
           <g className="dgl-numogram-lines" fill="none" stroke="currentColor" strokeWidth="1.4">
             <circle cx="260" cy="260" r="214" /><circle cx="260" cy="260" r="160" /><circle cx="260" cy="260" r="96" />
@@ -84,6 +86,13 @@ export function mountLexicon(ctx: FairgroundPluginContext, snapshot: PluginSnaps
           </g>
           <text x="130" y="319" fill="currentColor" fontFamily="monospace" fontSize="10" textAnchor="middle">N. LAND / 1990s</text>
         </svg>
+        <svg className="dgl-watermark dgl-land-sketch dgl-land-sketch-two" viewBox="0 0 260 330" role="presentation">
+          <g fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round">
+            <path strokeWidth="3" d="M75 108c-6-42 16-80 63-87 46-7 78 22 78 69 0 23-8 47-25 64-12 13-19 30-18 49l-8 74c-2 20-19 34-40 34h-31c-24 0-43-18-43-42v-65c0-22 9-40 24-54z" />
+            <path strokeWidth="2" d="M75 107c19-23 34-29 54-31 18-2 32-11 43-27 13 11 22 27 25 47M87 139c11 5 20 5 31 0m23 0c11 5 20 5 31 0M107 172c18 9 35 9 52 0M127 139c-2 12-1 20 5 28" />
+            <path strokeWidth="1.5" d="M61 90c-13 19-16 44-9 65m151-83c18 18 25 43 22 67M45 302c50 14 111 14 170-1" />
+          </g>
+        </svg>
         <svg className="dgl-watermark dgl-cigarette" viewBox="0 0 300 90" role="presentation">
           <g fill="none" stroke="currentColor" strokeLinecap="round">
             <path strokeWidth="3" d="M20 59c54-5 113-4 172 0l61 5c13 1 22-6 25-16" />
@@ -92,7 +101,15 @@ export function mountLexicon(ctx: FairgroundPluginContext, snapshot: PluginSnaps
           </g>
           <text x="150" y="84" fill="currentColor" fontFamily="monospace" fontSize="9" textAnchor="middle">MACHINIC DESIRE / SMOKE SIGNAL</text>
         </svg>
+        <svg className="dgl-watermark dgl-cigarette dgl-cigarette-two" viewBox="0 0 300 90" role="presentation">
+          <g fill="none" stroke="currentColor" strokeLinecap="round">
+            <path strokeWidth="3" d="M20 59c54-5 113-4 172 0l61 5c13 1 22-6 25-16" />
+            <path strokeWidth="2" d="M193 57l11-20 17 3-8 20M229 61l18 2" />
+            <path strokeWidth="1.5" d="M244 28c-8-11 9-14 1-25m19 28c-9-12 10-17 0-28m20 31c-8-9 7-14 0-23" />
+          </g>
+        </svg>
         <div className="dgl-ccru-stamp">CCRU<br /><span>SWARM / MELTDOWN / HYPERSTITION</span></div>
+        <div className="dgl-ccru-stamp dgl-ccru-stamp-two">CCRU / 1990s<br /><span>CYBERNETIC CULTURE</span></div>
       </div>
       <header className="dgl-hero">
         <div className="dgl-kicker">FIELD GUIDE / CONCEPTUAL TRANSLATION</div>
