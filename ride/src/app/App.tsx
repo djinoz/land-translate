@@ -66,10 +66,14 @@ export function mountLexicon(ctx: FairgroundPluginContext, snapshot: PluginSnaps
     return <main className="dgl-shell">
       <div className="dgl-watermarks" aria-hidden="true">
         <div className="dgl-numogram-tiles" style={{ backgroundImage: `url(${numogramUrl})` }} />
+        <img className="dgl-watermark dgl-numogram dgl-numogram-one" src={numogramUrl} alt="" />
+        <img className="dgl-watermark dgl-numogram dgl-numogram-two" src={numogramUrl} alt="" />
         <img className="dgl-watermark dgl-land-sketch" src={headUrl} alt="" />
         <img className="dgl-watermark dgl-land-sketch dgl-land-sketch-two" src={headUrl} alt="" />
         <img className="dgl-watermark dgl-cigarette" src={cigaretteUrl} alt="" />
         <img className="dgl-watermark dgl-cigarette dgl-cigarette-two" src={cigaretteUrl} alt="" />
+        <img className="dgl-watermark dgl-cigarette dgl-cigarette-three" src={cigaretteUrl} alt="" />
+        <img className="dgl-watermark dgl-cigarette dgl-cigarette-four" src={cigaretteUrl} alt="" />
         <div className="dgl-ccru-stamp">CCRU<br /><span>SWARM / MELTDOWN / HYPERSTITION</span></div>
         <div className="dgl-ccru-stamp dgl-ccru-stamp-two">CCRU / 1990s<br /><span>CYBERNETIC CULTURE</span></div>
       </div>
