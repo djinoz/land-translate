@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- cigarette body -->
+    <path d="M 96 291 L 318 291"/>
+    <path d="M 96 309 L 318 309"/>
+    <!-- rounded right end -->
+    <path d="M 318 291 Q 330 300 318 309"/>
+    <!-- filter band -->
+    <path d="M 268 291 L 268 309"/>
+    <path d="M 276 291 L 276 309"/>
+    <!-- filter hatch -->
+    <path d="M 283 293 L 279 307"/>
+    <path d="M 291 293 L 287 307"/>
+    <path d="M 299 293 L 295 307"/>
+    <path d="M 307 293 L 303 307"/>
+    <!-- burning tip edge -->
+    <path d="M 96 291 Q 90 296 93 300 Q 96 304 96 309"/>
+    <!-- ash -->
+    <path d="M 96 291 Q 84 288 76 293 Q 68 289 62 295 Q 55 292 52 299 Q 56 304 62 306 Q 69 311 77 307 Q 86 312 96 309"/>
+    <!-- ember flecks -->
+    <path d="M 84 297 L 88 299"/>
+    <path d="M 72 301 L 76 303"/>
+    <!-- smoke wisps -->
+    <path d="M 66 278 Q 52 258 66 238 Q 80 218 66 198 Q 54 180 64 160 Q 72 144 64 126"/>
+    <path d="M 84 272 Q 96 254 86 236 Q 76 220 88 200 Q 98 182 90 164"/>
+    <path d="M 52 268 Q 42 254 50 238 Q 58 224 50 208"/>
+    <!-- small drifting puff -->
+    <path d="M 70 104 Q 62 94 70 84 Q 78 74 72 62"/>
+  </g>
+</svg>

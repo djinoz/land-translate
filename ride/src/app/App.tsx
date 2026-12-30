@@ -3,6 +3,8 @@ import { createRoot } from 'react-dom/client';
 import type { FairgroundPluginContext, PluginSnapshot, ProgressSummary } from '@fairground/runtime';
 import { bySlug, entries, isLandAdjacent, searchEntries, stats, type LexiconEntry } from './data';
 import numogramUrl from '../assets/numogram.svg';
+import headUrl from '../assets/head.svg';
+import cigaretteUrl from '../assets/cigarette.svg';
 
 type State = { selectedSlug: string; explored: string[] };
 const DEFAULT = entries[0]!.slug;
@@ -64,50 +66,10 @@ export function mountLexicon(ctx: FairgroundPluginContext, snapshot: PluginSnaps
     return <main className="dgl-shell">
       <div className="dgl-watermarks" aria-hidden="true">
         <div className="dgl-numogram-tiles" style={{ backgroundImage: `url(${numogramUrl})` }} />
-        <svg className="dgl-watermark dgl-numogram" viewBox="0 0 520 520" role="presentation">
-          <g className="dgl-numogram-lines" fill="none" stroke="currentColor" strokeWidth="1.4">
-            <circle cx="260" cy="260" r="214" /><circle cx="260" cy="260" r="160" /><circle cx="260" cy="260" r="96" />
-            <path d="M260 46v428M46 260h428M109 109l302 302M411 109 109 411" />
-            <path d="M260 46 109 109 46 260l63 151 151 63 151-63 63-151-63-151z" />
-            <path d="M260 100 121 180v160l139 80 139-80V180z" />
-          </g>
-          <g className="dgl-numogram-numbers" fill="currentColor" fontFamily="monospace" fontSize="22" textAnchor="middle">
-            <text x="260" y="34">0</text><text x="427" y="116">1</text><text x="486" y="267">2</text><text x="407" y="430">3</text>
-            <text x="260" y="504">4</text><text x="108" y="430">5</text><text x="34" y="267">6</text><text x="94" y="116">7</text>
-            <text x="260" y="268">8</text><text x="260" y="176">9</text>
-          </g>
-        </svg>
-        <svg className="dgl-watermark dgl-land-sketch" viewBox="0 0 260 330" role="presentation">
-          <g fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round">
-            <path strokeWidth="3" d="M75 108c-6-42 16-80 63-87 46-7 78 22 78 69 0 23-8 47-25 64-12 13-19 30-18 49l-8 74c-2 20-19 34-40 34h-31c-24 0-43-18-43-42v-65c0-22 9-40 24-54z" />
-            <path strokeWidth="2" d="M75 107c19-23 34-29 54-31 18-2 32-11 43-27 13 11 22 27 25 47M87 139c11 5 20 5 31 0m23 0c11 5 20 5 31 0M107 172c18 9 35 9 52 0M127 139c-2 12-1 20 5 28" />
-            <path strokeWidth="2" d="M83 208c29 14 66 15 100 0M84 245c31 14 65 14 98 0M108 281c14-6 29-6 44 0" />
-            <path strokeWidth="1.5" d="M61 90c-13 19-16 44-9 65m151-83c18 18 25 43 22 67M45 302c50 14 111 14 170-1" />
-          </g>
-          <text x="130" y="319" fill="currentColor" fontFamily="monospace" fontSize="10" textAnchor="middle">N. LAND / 1990s</text>
-        </svg>
-        <svg className="dgl-watermark dgl-land-sketch dgl-land-sketch-two" viewBox="0 0 260 330" role="presentation">
-          <g fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round">
-            <path strokeWidth="3" d="M75 108c-6-42 16-80 63-87 46-7 78 22 78 69 0 23-8 47-25 64-12 13-19 30-18 49l-8 74c-2 20-19 34-40 34h-31c-24 0-43-18-43-42v-65c0-22 9-40 24-54z" />
-            <path strokeWidth="2" d="M75 107c19-23 34-29 54-31 18-2 32-11 43-27 13 11 22 27 25 47M87 139c11 5 20 5 31 0m23 0c11 5 20 5 31 0M107 172c18 9 35 9 52 0M127 139c-2 12-1 20 5 28" />
-            <path strokeWidth="1.5" d="M61 90c-13 19-16 44-9 65m151-83c18 18 25 43 22 67M45 302c50 14 111 14 170-1" />
-          </g>
-        </svg>
-        <svg className="dgl-watermark dgl-cigarette" viewBox="0 0 300 90" role="presentation">
-          <g fill="none" stroke="currentColor" strokeLinecap="round">
-            <path strokeWidth="3" d="M20 59c54-5 113-4 172 0l61 5c13 1 22-6 25-16" />
-            <path strokeWidth="2" d="M193 57l11-20 17 3-8 20M229 61l18 2" />
-            <path strokeWidth="1.5" d="M244 28c-8-11 9-14 1-25m19 28c-9-12 10-17 0-28m20 31c-8-9 7-14 0-23" />
-          </g>
-          <text x="150" y="84" fill="currentColor" fontFamily="monospace" fontSize="9" textAnchor="middle">MACHINIC DESIRE / SMOKE SIGNAL</text>
-        </svg>
-        <svg className="dgl-watermark dgl-cigarette dgl-cigarette-two" viewBox="0 0 300 90" role="presentation">
-          <g fill="none" stroke="currentColor" strokeLinecap="round">
-            <path strokeWidth="3" d="M20 59c54-5 113-4 172 0l61 5c13 1 22-6 25-16" />
-            <path strokeWidth="2" d="M193 57l11-20 17 3-8 20M229 61l18 2" />
-            <path strokeWidth="1.5" d="M244 28c-8-11 9-14 1-25m19 28c-9-12 10-17 0-28m20 31c-8-9 7-14 0-23" />
-          </g>
-        </svg>
+        <img className="dgl-watermark dgl-land-sketch" src={headUrl} alt="" />
+        <img className="dgl-watermark dgl-land-sketch dgl-land-sketch-two" src={headUrl} alt="" />
+        <img className="dgl-watermark dgl-cigarette" src={cigaretteUrl} alt="" />
+        <img className="dgl-watermark dgl-cigarette dgl-cigarette-two" src={cigaretteUrl} alt="" />
         <div className="dgl-ccru-stamp">CCRU<br /><span>SWARM / MELTDOWN / HYPERSTITION</span></div>
         <div className="dgl-ccru-stamp dgl-ccru-stamp-two">CCRU / 1990s<br /><span>CYBERNETIC CULTURE</span></div>
       </div>
