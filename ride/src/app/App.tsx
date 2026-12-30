@@ -70,6 +70,8 @@ export function mountLexicon(ctx: FairgroundPluginContext, snapshot: PluginSnaps
         <img className="dgl-watermark dgl-numogram dgl-numogram-two" src={numogramUrl} alt="" />
         <img className="dgl-watermark dgl-land-sketch" src={headUrl} alt="" />
         <img className="dgl-watermark dgl-land-sketch dgl-land-sketch-two" src={headUrl} alt="" />
+        <img className="dgl-watermark dgl-land-sketch dgl-land-sketch-three" src={headUrl} alt="" />
+        <img className="dgl-watermark dgl-land-sketch dgl-land-sketch-four" src={headUrl} alt="" />
         <img className="dgl-watermark dgl-cigarette" src={cigaretteUrl} alt="" />
         <img className="dgl-watermark dgl-cigarette dgl-cigarette-two" src={cigaretteUrl} alt="" />
         <img className="dgl-watermark dgl-cigarette dgl-cigarette-three" src={cigaretteUrl} alt="" />
