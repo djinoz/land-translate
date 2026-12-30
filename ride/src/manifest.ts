@@ -2,7 +2,7 @@ import type { PluginManifest } from '@fairground/runtime';
 
 export const manifest: PluginManifest = {
   id: 'dg-land-lexicon',
-  version: '1.0.0',
+  version: '1.0.1',
   apiVersion: '1',
   title: 'D&G / Land Lexicon',
   shortDescription: 'A readable field guide to Deleuze, Guattari, and Nick Land — terms, tensions, and conceptual lineages.',
