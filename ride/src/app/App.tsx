@@ -114,8 +114,7 @@ export function mountLexicon(ctx: FairgroundPluginContext, snapshot: PluginSnaps
       <header className="dgl-hero">
         <div className="dgl-kicker">FIELD GUIDE / CONCEPTUAL TRANSLATION</div>
         <h1>D&G <span>/</span> Land <em>Lexicon</em></h1>
-        <p>Make the dense stuff legible without making it harmless. Explore the terms, their lineages, and the points where Deleuze & Guattari diverge from Nick Land.</p>
-        <a className="dgl-about-link" href="https://djinoz.substack.com/p/app-d-and-g-land-lexicon" target="_blank" rel="noreferrer">About this lexicon on Substack ↗</a>
+        <p>Make the dense stuff legible without making it harmless. Explore the terms, their lineages, and the points where Deleuze & Guattari diverge from Nick Land. <a className="dgl-why-link" href="https://djinoz.substack.com/p/app-d-and-g-land-lexicon" target="_blank" rel="noreferrer">Why?</a></p>
         <div className="dgl-meta"><span>{stats.total} terms</span><span>{stats.dg} D&G anchors</span><span>{stats.land} Land / crossover terms</span><span>{state.explored.length} explored</span></div>
       </header>
       <section className="dgl-workbench">
