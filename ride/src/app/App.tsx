@@ -1,13 +1,15 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import type { FairgroundPluginContext, PluginSnapshot, ProgressSummary } from '@fairground/runtime';
 import { bySlug, entries, isLandAdjacent, searchEntries, stats, type LexiconEntry } from './data';
 import numogramUrl from '../assets/numogram.svg';
 import headUrl from '../assets/head.svg';
 import cigaretteUrl from '../assets/cigarette.svg';
+import TvStaticOverlay from './TvStaticOverlay';
 
 type State = { selectedSlug: string; explored: string[] };
 const DEFAULT = entries[0]!.slug;
+
 function stateFrom(snapshot?: PluginSnapshot): State {
   const raw = (snapshot?.state ?? {}) as Partial<State>;
   const explored = Array.isArray(raw.explored) ? [...new Set(raw.explored.filter((s): s is string => typeof s === 'string' && bySlug.has(s)))] : [];
@@ -37,6 +39,9 @@ export function mountLexicon(ctx: FairgroundPluginContext, snapshot: PluginSnaps
     const [isOwner, setIsOwner] = useState(false);
     const [adminSuggestions, setAdminSuggestions] = useState<Array<{ id: string; term: string; suggestion: string; submitterNickname: string; status: string; createdAt: string }>>([]);
     const [adminError, setAdminError] = useState('');
+    const tvStaticBursts = useRef(0);
+    const hasMountedTranslation = useRef(false);
+    const [tvStatic, setTvStatic] = useState(false);
     replaceMountedState = (next) => {
       state = next;
       setCurrent(next.selectedSlug);
@@ -49,6 +54,18 @@ export function mountLexicon(ctx: FairgroundPluginContext, snapshot: PluginSnaps
       state = { selectedSlug: entry.slug, explored: state.explored.includes(entry.slug) ? state.explored : [...state.explored, entry.slug] };
       setCurrent(entry.slug); setQuery(entry.term); setOpen(false); ctx.navigation.setSubRoute(`/term/${entry.slug}`); save();
     };
+    useEffect(() => {
+      if (!hasMountedTranslation.current) {
+        hasMountedTranslation.current = true;
+        return;
+      }
+      if (tvStaticBursts.current >= 3) return;
+      tvStaticBursts.current += 1;
+      setTvStatic(true);
+      const timer = window.setTimeout(() => setTvStatic(false), 500);
+      return () => window.clearTimeout(timer);
+    }, [current]);
+
     useEffect(() => {
       let live = true;
       void ctx.account.isOwner().then((owner: boolean) => {
@@ -63,7 +80,8 @@ export function mountLexicon(ctx: FairgroundPluginContext, snapshot: PluginSnaps
       const match = /^\/term\/([a-z0-9-]+)$/.exec(ctx.navigation.subRoute);
       if (match && bySlug.has(match[1]!)) choose(bySlug.get(match[1]!)!);
     }, []);
-    return <main className="dgl-shell">
+    return <main className={`dgl-shell${tvStatic ? ' dgl-shell--tv-static' : ''}`}>
+      {tvStatic ? <TvStaticOverlay /> : null}
       <div className="dgl-watermarks" aria-hidden="true">
         <div className="dgl-numogram-tiles" style={{ backgroundImage: `url(${numogramUrl})` }} />
         <img className="dgl-watermark dgl-numogram dgl-numogram-one" src={numogramUrl} alt="" />
