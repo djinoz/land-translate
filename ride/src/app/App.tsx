@@ -62,7 +62,7 @@ export function mountLexicon(ctx: FairgroundPluginContext, snapshot: PluginSnaps
       if (tvStaticBursts.current >= 3) return;
       tvStaticBursts.current += 1;
       setTvStatic(true);
-      const timer = window.setTimeout(() => setTvStatic(false), 500);
+      const timer = window.setTimeout(() => setTvStatic(false), 800);
       return () => window.clearTimeout(timer);
     }, [current]);
 
